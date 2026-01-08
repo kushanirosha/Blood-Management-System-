@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blood Bank Details</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff416c, #7c2ae8);
+      background-size: cover;
+	    background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-color: #f8f9fa;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: 100px auto;
+      background-color: rgba(255, 255, 255, 0.95);
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    h1 {
+      text-align: center;
+      color: #F00640;
+      margin-bottom: 30px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #2312B9;
+    }
+
+    input[type="text"] {
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    button[type="submit"] {
+      padding: 12px;
+      background-color: #F00640;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #c00535;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 30px 15px;
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Blood Bank Details</h1>
+    <form method="POST" action="../php/bank.php" enctype='multipart/form-data'>
+      <label for="name">Bank Name</label>
+      <input type="text" name="name" id="name" size="25" required>
+
+      <label for="blood_type">Blood Type</label>
+      <input type="text" name="blood_type" id="blood_type" size="20" required>
+
+      <label for="order">Order</label>
+      <input type="text" name="order" id="order" required>
+
+      <label for="issue">Issue</label>
+      <input type="text" name="issue" id="issue" size="30" required>
+
+      <button type="submit" name="reg">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>

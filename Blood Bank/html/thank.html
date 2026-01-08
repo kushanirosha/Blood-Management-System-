@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff416c, #7c2ae8);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 450px;
+      width: 90%;
+      background-color: rgba(255, 255, 255, 0.96);
+      padding: 35px 30px;
+      border-radius: 14px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+      text-align: center;
+    }
+
+    .container img {
+      width: 180px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: #F00640;
+      margin-bottom: 15px;
+      text-shadow: 1px 1px 2px #ffffff;
+    }
+
+    p {
+      color: #333;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background-color: #F00640;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #c00535;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 25px 20px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+      p {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <img src="https://media.istockphoto.com/vectors/vector-illustration-of-blood-drop-character-3d-effect-thank-you-donor-vector-id1304287274?k=20&m=1304287274&s=612x612&w=0&h=M34JwWER6ius4X5f8DHbQxeow8gqSAi2WD59Eidhc-k=" 
+         alt="Thank You">
+
+    <h1>Thank You!</h1>
+    <p>Thank you for using our system.  
+       Your blood details were successfully submitted.</p>
+
+    <a href="home.html" class="btn">Go to Dashboard</a>
+  </div>
+
+</body>
+</html>

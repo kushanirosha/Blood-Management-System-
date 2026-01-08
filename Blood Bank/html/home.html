@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blood Donation System</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff416c, #7c2ae8);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    h1 {
+      color: white;
+      text-align: center;
+      font-size: 36px;
+      margin: 30px 0 20px;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      padding: 40px;
+      flex-grow: 1;
+      width: 100%;
+      box-sizing: border-box;
+      align-items: center;
+      justify-items: center;
+    }
+
+    .grid-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 250px;
+      height: 80px;
+      background-color: #A01416;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      text-decoration: none;
+      text-align: center;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .grid-button:hover {
+      background-color: #7c1012;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 24px;
+        margin: 20px 0;
+      }
+
+      .grid-button {
+        height: 60px;
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1> ENTER BLOOD DONATION SYSTEM DETAILS </h1>
+
+  <div class="grid-container">
+    <a href="donator.html" class="grid-button">DONATOR</a>
+    <a href="patient.html" class="grid-button">PATIENT</a>
+    <a href="bank.html" class="grid-button">BLOOD BANK</a>
+    <a href="blood.html" class="grid-button">BLOOD</a>
+    <a href="hospital.html" class="grid-button">HOSPITAL</a>
+    <a href="receptions.html" class="grid-button">RECEPTIONS</a>
+  </div>
+
+</body>
+</html>
